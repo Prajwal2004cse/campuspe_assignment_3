@@ -1,86 +1,84 @@
-# Full Stack Authentication & Dashboard App
+# 🚀 CampusPe Assignment 3 - Full Stack MERN App with MySQL
 
-This project is a full-stack web application built using React, Node.js, Express, and MySQL. It includes user authentication and a dashboard with full CRUD operations.
+## 📌 Project Overview
+This project is a full-stack web application built using React.js, Node.js, Express.js, and MySQL. It includes a complete authentication system along with a dashboard that supports full CRUD operations.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
+### 🔐 Authentication
 - User Registration
-- User Login (JWT Authentication)
-- Protected Dashboard
-- Create, Read, Update, Delete (CRUD) operations
-- Logout functionality
-- Responsive UI using Bootstrap
+- User Login using JWT
+- Password Hashing using bcrypt
+- Forgot Password (Token generation)
+- Reset Password using token
+
+### 📊 Dashboard
+- Add new items
+- View all items
+- Edit items
+- Delete items
+- Status tracking (Active / Pending / Completed)
+
+### 📈 Statistics
+- Total items count
+- Active items
+- Pending items
+- Completed items
+
+### 🎨 UI/UX
+- Fully responsive design (Mobile + Tablet + Desktop)
+- Modern UI using Tailwind CSS
+- Glassmorphism design
+- Toast notifications (react-hot-toast)
+- Smooth animations and transitions
+- Loading states
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
-### Frontend:
+### Frontend
 - React.js
+- Tailwind CSS
 - Axios
-- Bootstrap
 
-### Backend:
+### Backend
 - Node.js
 - Express.js
 - MySQL
-- JWT Authentication
-- Bcrypt
+- JWT (Authentication)
+- bcrypt (Password hashing)
 
 ---
 
 ## 📂 Project Structure
+CampusPe-Assignment-3/
+│
+├── backend/
+│ ├── controllers/
+│ ├── routes/
+│ ├── middleware/
+│ ├── db.js
+│ └── server.js
+│
+├── frontend/
+│ ├── src/
+│ │ ├── components/
+│ │ ├── App.js
+│ │ └── index.js
+│
+└── README.md
 
-frontend/
-backend/
-screenshots/
-
----
-
-## 🔐 Authentication Flow
-
-- User registers → data stored in MySQL
-- User logs in → JWT token generated
-- Token stored in localStorage
-- Protected routes use token verification
-
----
-
-## 📸 Screenshots
-
-### Login Page
-![Login](screenshots/login.png)
-
-### Register Page
-![Register](screenshots/register.png)
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
 
 ---
 
-## ▶️ How to Run
+## ⚙️ Setup Instructions
 
-### Backend:
-cd backend  
-npm install  
-node server.js  
+### 🔹 Backend Setup
 
-### Frontend:
-cd frontend  
-npm install  
-npm start  
-
----
-
-## 📌 Author
-
-Prajwal J S
-
----
-
-## 🔗 Repository Link
-
-https://github.com/Prajwal2004cse/CampusPe_assignment_3
+```bash
+cd backend
+npm install
+node server.js
